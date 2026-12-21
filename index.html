@@ -36,6 +36,7 @@ section{padding:clamp(72px,10vw,136px) 0;position:relative}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
 html,body{overflow-x:clip}
 @media(max-width:860px){.scroll-cue{display:none!important}}
+.scroll-cue{display:none!important}
 </style>
 </head>
 <body>
@@ -76,7 +77,7 @@ html,body{overflow-x:clip}
 
 <style>
 /* ① ヒーロー（A4 巨大文字＋浮遊素材＋マウスの奥行き） */
-.hero{background:radial-gradient(120% 100% at 70% 30%,#4E9A23,var(--primary-deep));color:#fff;min-height:min(100svh,920px);display:grid;align-items:center;overflow:hidden;padding:120px 0 80px}
+.hero{background:radial-gradient(120% 100% at 70% 30%,#4E9A23,var(--primary-deep));color:#fff;min-height:0;display:grid;align-items:center;overflow:hidden;padding:120px 0 64px}
 .hero{position:relative}.hbg{position:absolute;inset:0;z-index:0}.hbg img{width:100%;height:100%;object-fit:cover;object-position:60% 30%;animation:kb 18s ease-out both;filter:saturate(.9)}.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,33,8,.94) 0%,rgba(14,33,8,.78) 42%,rgba(14,33,8,.25) 100%),linear-gradient(0deg,rgba(14,33,8,.8),transparent 45%)}@keyframes kb{from{transform:scale(1.15)}to{transform:scale(1)}}@media(max-width:860px){.hbg::after{background:linear-gradient(0deg,rgba(14,33,8,.95) 0%,rgba(14,33,8,.75) 55%,rgba(14,33,8,.35) 100%)}.hbg img{object-position:62% 20%}}
 .hcap{position:absolute;right:clamp(16px,4vw,48px);bottom:22px;z-index:2;margin:0;font:800 12px var(--f-num);letter-spacing:.12em;color:rgba(255,255,255,.75)}@media(max-width:860px){.hcap{display:none}}
 .hero .giant{position:absolute;right:-3vw;bottom:-5vw;font-family:var(--f-display);font-size:clamp(7rem,30vw,26rem);line-height:.8;color:rgba(255,255,255,.05);white-space:nowrap;pointer-events:none}
@@ -118,12 +119,10 @@ html,body{overflow-x:clip}
 <div class="giant" aria-hidden="true">はなそう</div>
 <div class="w">
 <div>
-<span class="badge"><i></i>2027年春インターン　申込締切 12/31</span>
+<span class="badge"><i></i>申込締切 12/31</span>
 <h1><span class="ln"><span>インターン</span></span><span class="ln"><span><em>無料</em>説明会</span></span></h1>
-<p class="sub">春休みの2か月（2/1〜3/31）、議員やNPO・NGOの現場で働くインターンシップ。説明会では大学生スタッフと1対1で話して、あなたに合う活動先を一緒に考えます。</p>
-<div class="cta"><a class="btn" href="#staff">説明会を予約する →</a><a class="btn ghost" href="#intern">インターンの中身を見る</a></div>
-<p class="ddl">申込締切 <b>2026年12月31日</b>（説明会のあと、参加する人だけ申し込み）</p>
-<div class="chips"><span>説明会は1対1・オンライン</span><span>60〜90分</span><span>大学1・2年生から</span></div>
+<p class="sub">大学生スタッフと1対1、オンラインで話せます。</p>
+<div class="cta"><a class="btn" href="#staff">説明会を予約する →</a></div>
 </div>
 </div>
 <div class="scroll-cue" aria-hidden="true">スクロール<i></i></div>
@@ -167,7 +166,7 @@ html,body{overflow-x:clip}
 </style>
 <section class="staff" id="staff" aria-labelledby="stH"><div class="grain" aria-hidden="true"></div><div class="w" style="position:relative">
 <p class="eyebrow">// 01 — 予約</p><h2 class="h2 rv" id="stH">予約はこちらから</h2>
-<p class="lead">担当するのは、広島第一支部の大学生スタッフ。<b>どのスタッフでも、説明する内容は同じです。</b>話しやすそうな人を選んで、予約ボタンから空いている日時を選んでください。</p>
+<p class="lead">説明する内容は、どのスタッフでも同じです。</p>
 <div class="sgrid" id="sgrid"><article class="sc rv" style="transition-delay:0.0s"><div class="av" aria-hidden="true"><img src="img/yuki.webp" alt="" loading="lazy"></div><div><div class="g">大学2年・支部代表</div><h3><small class="yomi">といしがわ ゆうき</small>戸石川 悠喜</h3><p class="hi"><b>話せること</b>支部の全体のこと。協賛やイベントの企画のこと</p></div><button type="button" class="more">プロフィールを大きく見る</button><a class="btn" href="https://calendar.app.google/kGzYNwKijtNT8Zea6" target="_blank" rel="noopener">戸石川さんに予約 →</a></article><article class="sc rv" style="transition-delay:0.08s"><div class="av" aria-hidden="true"><img src="img/momoka.webp" alt="" loading="lazy"></div><div><div class="g">大学3年・デジタルマーケティング統括</div><h3><small class="yomi">ほりの ももか</small>堀野 桃夏</h3><p class="hi"><b>話せること</b>Instagramなど、SNSでの発信のこと</p></div><button type="button" class="more">プロフィールを大きく見る</button><a class="btn" href="https://calendar.app.google/hDyDUcvnXRdfxz5BA" target="_blank" rel="noopener">堀野さんに予約 →</a></article><article class="sc rv" style="transition-delay:0.16s"><div class="av" aria-hidden="true"><img src="img/koharu.webp" alt="" loading="lazy"></div><div><div class="g">大学2年・人財開発統括</div><h3><small class="yomi">おがわ こはる</small>小川 采春</h3><p class="hi"><b>話せること</b>スタッフの相談役。活動と大学生活の両立のこと</p></div><button type="button" class="more">プロフィールを大きく見る</button><a class="btn" href="https://calendar.app.google/4cx7yQP56vF9tKZy8" target="_blank" rel="noopener">小川さんに予約 →</a></article><article class="sc rv" style="transition-delay:0.24s"><div class="av" aria-hidden="true"><img src="img/subaru.webp" alt="" loading="lazy"></div><div><div class="g">大学2年・プログラム統括</div><h3><small class="yomi">きたむら すばる</small>北村 昴晴</h3><p class="hi"><b>話せること</b>キックオフなど、インターン中のイベントのこと</p></div><button type="button" class="more">プロフィールを大きく見る</button><a class="btn" href="https://calendar.app.google/VMsGELH2LLB5taG77" target="_blank" rel="noopener">北村さんに予約 →</a></article></div>
 </div></section>
 <dialog class="sd" id="sd" aria-labelledby="sdN"><div class="sdin"><div class="sdp"><img id="sdI" alt=""></div><div class="sdt"><p class="eyebrow" id="sdK"></p><h3 id="sdN"></h3><p class="hi" id="sdH"></p><a class="btn" id="sdB" target="_blank" rel="noopener"></a><div class="sdnav"><button type="button" id="sdPrev" aria-label="前のスタッフ">←</button><span id="sdC"></span><button type="button" id="sdNext" aria-label="次のスタッフ">→</button></div><div class="sdth" id="sdT"></div></div><button type="button" class="sdx" id="sdX" aria-label="閉じる">×</button></div></dialog>
