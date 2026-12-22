@@ -77,7 +77,7 @@ html,body{overflow-x:clip}
 
 <style>
 /* ① ヒーロー（A4 巨大文字＋浮遊素材＋マウスの奥行き） */
-.hero{background:radial-gradient(120% 100% at 70% 30%,#4E9A23,var(--primary-deep));color:#fff;min-height:0;display:grid;align-items:center;overflow:hidden;padding:104px 0 48px}
+.hero{background:radial-gradient(120% 100% at 70% 30%,#4E9A23,var(--primary-deep));color:#fff;min-height:0;display:grid;align-items:center;overflow:hidden;padding:84px 0 20px}
 .hero{position:relative}.hbg{position:absolute;inset:0;z-index:0}.hbg img{width:100%;height:100%;object-fit:cover;object-position:60% 30%;animation:kb 18s ease-out both;filter:saturate(.9)}.hbg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(14,33,8,.94) 0%,rgba(14,33,8,.78) 42%,rgba(14,33,8,.25) 100%),linear-gradient(0deg,rgba(14,33,8,.8),transparent 45%)}@keyframes kb{from{transform:scale(1.15)}to{transform:scale(1)}}@media(max-width:860px){.hbg::after{background:linear-gradient(0deg,rgba(14,33,8,.95) 0%,rgba(14,33,8,.75) 55%,rgba(14,33,8,.35) 100%)}.hbg img{object-position:62% 20%}}
 .hcap{position:absolute;right:clamp(16px,4vw,48px);bottom:22px;z-index:2;margin:0;font:800 12px var(--f-num);letter-spacing:.12em;color:rgba(255,255,255,.75)}@media(max-width:860px){.hcap{display:none}}
 .hero .giant{position:absolute;right:-3vw;bottom:-5vw;font-family:var(--f-display);font-size:clamp(7rem,30vw,26rem);line-height:.8;color:rgba(255,255,255,.05);white-space:nowrap;pointer-events:none}
@@ -111,7 +111,7 @@ html,body{overflow-x:clip}
 .scroll-cue{position:absolute;left:50%;bottom:22px;translate:-50% 0;z-index:2;font:800 11px var(--f-num);letter-spacing:.24em;display:flex;flex-direction:column;align-items:center;gap:8px;opacity:.8}
 .scroll-cue i{width:1px;height:40px;background:linear-gradient(#fff,transparent);animation:cue 1.8s var(--ease) infinite;transform-origin:top}
 @keyframes cue{0%{transform:scaleY(0)}50%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
-@media(max-width:860px){.hero{padding:88px 0 32px}.hero .w{grid-template-columns:minmax(0,1fr)}.orb{max-width:250px;order:-1;margin-top:8px}.fl{display:none}}
+@media(max-width:860px){.hero{padding:74px 0 12px}.hero .w{grid-template-columns:minmax(0,1fr)}.orb{max-width:250px;order:-1;margin-top:8px}.fl{display:none}}
 @media(max-width:420px){.hd .btn .dl{display:none}}
 </style>
 <section class="hero" id="top">
